@@ -7,8 +7,8 @@ title = 'Datenschutzerklärung'
 Verantwortlich im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:
 
 Mathias Fritsch\
-[PLATZHALTER: Straße und Hausnummer]\
-[PLATZHALTER: PLZ und Ort]\
+Bockhorster Höhe 108\
+21031 Hamburg\
 E-Mail: [PLATZHALTER: E-Mail-Adresse]
 
 ## 2. Allgemeines

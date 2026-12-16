@@ -5,8 +5,8 @@ title = 'Impressum'
 ## Angaben gemäß § 5 DDG
 
 Mathias Fritsch\
-[PLATZHALTER: Straße und Hausnummer]\
-[PLATZHALTER: PLZ und Ort]
+Bockhorster Höhe 108\
+21031 Hamburg
 
 ## Kontakt
 
