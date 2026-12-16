@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.LanguageCode | default "de" }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+  <meta name="description" content="{{ site.Params.description }}">
+  {{ with resources.Get "css/site.css" }}{{ with . | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">{{ end }}{{ end }}
+</head>
+<body>
+  <main class="wrap">
+    {{ block "main" . }}{{ end }}
+  </main>
+  <footer class="wrap footer">
+    <span>© {{ now.Year }} {{ site.Params.name }}</span>
+    <nav>
+      {{ if not .IsHome }}<a href="{{ "/" | relURL }}">Start</a>{{ end }}
+      <a href="{{ "/impressum/" | relURL }}">Impressum</a>
+    </nav>
+  </footer>
+</body>
+</html>

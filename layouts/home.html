@@ -1,0 +1,29 @@
+{{ define "main" }}
+<header class="hero">
+  {{ with site.Params.photo }}
+    <img class="avatar" src="{{ . | relURL }}" alt="Foto von {{ site.Params.name }}" width="128" height="128">
+  {{ else }}
+    {{ $parts := split site.Params.name " " }}
+    <div class="avatar initials" aria-hidden="true">{{ range $parts }}{{ substr . 0 1 }}{{ end }}</div>
+  {{ end }}
+  <div>
+    <h1>{{ site.Params.name }}</h1>
+    <p class="role">{{ site.Params.role }}</p>
+    {{ with site.Params.location }}<p class="meta">{{ . }}</p>{{ end }}
+  </div>
+</header>
+
+<article class="content">
+  {{ .Content }}
+</article>
+
+{{ if or site.Params.email site.Params.links }}
+<section class="contact">
+  <h2>Kontakt</h2>
+  <ul class="links">
+    {{ with site.Params.email }}<li><a href="mailto:{{ . }}">{{ . }}</a></li>{{ end }}
+    {{ range site.Params.links }}<li><a href="{{ .url }}" rel="me noopener">{{ .name }}</a></li>{{ end }}
+  </ul>
+</section>
+{{ end }}
+{{ end }}
