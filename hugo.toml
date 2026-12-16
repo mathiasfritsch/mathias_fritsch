@@ -4,25 +4,15 @@ defaultContentLanguage = 'de'
 title = 'Mathias Fritsch'
 disableKinds = ['taxonomy', 'term', 'RSS', 'section']
 
-# Persönliche Angaben. Leere Werte werden auf der Seite ausgeblendet.
 [params]
   name = 'Mathias Fritsch'
   role = ''          # z. B. 'Softwareentwickler'
   location = ''      # z. B. 'Hamburg'
   description = 'Persönliche Website von Mathias Fritsch'
-  # Foto unter static/images/ ablegen und hier eintragen, z. B. '/images/mathias.jpg'.
-  # Leer lassen, dann werden die Initialen angezeigt.
+
   photo = ''
   email = ''          # z. B. 'kontakt@example.com'
 
-  # Links: beliebig viele, Reihenfolge = Anzeige. Leere Liste blendet den Bereich aus.
-  [[params.links]]
-    name = 'GitHub'
-    url = 'https://github.com/mathiasfritsch'
-  # Weitere Links einfach ergänzen, z. B.:
-  # [[params.links]]
-  #   name = 'LinkedIn'
-  #   url = 'https://www.linkedin.com/in/...'
 
 [markup.goldmark.renderer]
   unsafe = true
