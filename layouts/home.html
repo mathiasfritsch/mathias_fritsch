@@ -8,7 +8,7 @@
   {{ end }}
   <div>
     <h1>{{ site.Params.name }}</h1>
-    <p class="role">{{ site.Params.role }}</p>
+    {{ with site.Params.role }}<p class="role">{{ . }}</p>{{ end }}
     {{ with site.Params.location }}<p class="meta">{{ . }}</p>{{ end }}
   </div>
 </header>

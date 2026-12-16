@@ -2,6 +2,8 @@
 
 Persönliche Website, gebaut mit [Hugo](https://gohugo.io/) (ohne Theme), gehostet auf Cloudflare Pages.
 
+Inhalte anpassen: Angaben in `hugo.toml`, Texte in `content/`.
+
 - Persönliche Angaben (Name, Rolle, Ort, Foto, E-Mail, Links): `hugo.toml` unter `[params]`
 - Text der Startseite: `content/_index.md`
 - Impressum: `content/impressum.md`

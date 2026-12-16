@@ -2,10 +2,8 @@
 title = 'Impressum'
 +++
 
-## Angaben gemäß § 5 DDG
+## Verantwortlich für den Inhalt
 
-[PLATZHALTER: Vor- und Nachname]\
-[PLATZHALTER: Straße und Hausnummer]\
-[PLATZHALTER: PLZ und Ort]
+Mathias Fritsch
 
-**Kontakt:** [PLATZHALTER: E-Mail-Adresse]
+Diese Website ist ein privates, nicht-kommerzielles Angebot. Kontakt über die auf der Startseite genannten Wege.
