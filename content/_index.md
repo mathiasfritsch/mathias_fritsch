@@ -2,13 +2,10 @@
 title = 'Mathias Fritsch'
 +++
 
-## Mathias Fritsch - Freelancer Programmierung .Net
+## Freelancer für .NET-Entwicklung
 
-Ich programmiere seit vielen Jahren Geschäftanwendungen in .Net.
-Mein Fokus liegt dabei vor allem auf Webanwendungen.
+Ich entwickle seit vielen Jahren Geschäftsanwendungen mit .NET. Mein Schwerpunkt liegt dabei vor allem auf Webanwendungen.
 
-Technologien:
+**Technologien:** ASP.NET, Angular, RabbitMQ, Terraform, AWS und Kubernetes.
 
-Asp.Net, Angular, RabbitMq, Terraform, AWS und Kubernetes.
-
-In den letzten Jahren habe ich mich fachlich mit der Marktkommunikation in der Energiewitschaft und dabei mit Regelenergie und Redispatch beschäftigt.
+In den letzten Jahren habe ich mich fachlich mit der Marktkommunikation in der Energiewirtschaft beschäftigt, insbesondere mit Regelenergie und Redispatch.
