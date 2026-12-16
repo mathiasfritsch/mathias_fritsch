@@ -9,7 +9,7 @@ Verantwortlich im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:
 Mathias Fritsch\
 Bockhorster Höhe 108\
 21031 Hamburg\
-E-Mail: [PLATZHALTER: E-Mail-Adresse]
+E-Mail: mathias.fritsch.hh@gmail.com
 
 ## 2. Allgemeines
 

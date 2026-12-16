@@ -10,7 +10,7 @@ Bockhorster Höhe 108\
 
 ## Kontakt
 
-E-Mail: [PLATZHALTER: E-Mail-Adresse]
+E-Mail: mathias.fritsch.hh@gmail.com
 
 ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 
