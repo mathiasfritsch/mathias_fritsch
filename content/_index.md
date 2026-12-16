@@ -2,10 +2,13 @@
 title = 'Mathias Fritsch'
 +++
 
-## Über mich
+## Mathias Fritsch - Freelancer Programmierung .Net
 
-Willkommen auf meiner persönlichen Website. Hier findest du ein paar Informationen über mich und wie du mich erreichen kannst.
+Ich programmiere seit vielen Jahren Geschäftanwendungen in .Net.
+Mein Fokus liegt dabei vor allem auf Webanwendungen.
 
-## Engagement
+Technologien:
 
-Ich engagiere mich beim [Post-SV Bergedorf](https://postbergedorf.pages.dev/), einem Breitensportverein in Hamburg-Bergedorf.
+Asp.Net, Angular, RabbitMq, Terraform, AWS und Kubernetes.
+
+In den letzten Jahren habe ich mich fachlich mit der Marktkommunikation in der Energiewitschaft und dabei mit Regelenergie und Redispatch beschäftigt.
